@@ -1,0 +1,34 @@
+name= "kingshuk"
+print(len(name))
+# print(name.endswith("uk"))
+# print(name.endswith("uu"))
+# print(name.startswith("kin"))
+# print(name.startswith("Kin"))
+# print(name.capitalize()) #only the starting char
+# # print(name.upper())
+# # print(name.lower())
+# print(name.swapcase() )    # Upper <-> lower
+
+s="vuter raja dilo bor"
+# print(s.swapcase()) ##every letter swapped
+# print(s.capitalize()) ##only the first word is capitalized
+# print(s.title() ) ##every word is capitalized(1st letter)
+# print(s.isalpha() ) # only alphabets?
+# print(s.isdigit() )  # only digits?
+# print(s.isalnum() ) # alphabets + digits?
+# print(s.isspace()) # only spaces
+# print(s.count("o")) #count occurance
+# print(s.replace("raja", "rani")) ##WOWOWOWOWOW
+# print(s.find("dilo")) ##returns the index of d , ow -1
+# print(s.index("bor"))
+z="     vuter raja dilo bor      "
+# print(z.strip()) ##removes spaces
+# print(z.lstrip())
+# print(z.rstrip())
+ 
+    
+   
+    
+
+
+
