@@ -1,12 +1,12 @@
 name= "kingshuk"
+#STRING WILL NOT BE CHANGED BY APPLYING FUNC.
+
 print(len(name))
 # print(name.endswith("uk"))
-# print(name.endswith("uu"))
 # print(name.startswith("kin"))
 # print(name.startswith("Kin"))
 # print(name.capitalize()) #only the starting char
 # # print(name.upper())
-# # print(name.lower())
 # print(name.swapcase() )    # Upper <-> lower
 
 s="vuter raja dilo bor"
