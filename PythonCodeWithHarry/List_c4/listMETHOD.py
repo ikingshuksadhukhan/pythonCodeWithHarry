@@ -22,3 +22,4 @@ print(sum(list2))
 # list2.pop(2) ##index
 print(list2.pop(2)) ##it also returns the pop value
 print(list2)
+print(98 in list2)
