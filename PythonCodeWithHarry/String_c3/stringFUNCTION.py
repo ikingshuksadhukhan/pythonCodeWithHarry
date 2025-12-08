@@ -1,7 +1,7 @@
 name= "kingshuk"
 #STRING WILL NOT BE CHANGED BY APPLYING FUNC.
 
-print(len(name))
+# print(len(name))
 # print(name.endswith("uk"))
 # print(name.startswith("kin"))
 # print(name.startswith("Kin"))
@@ -19,8 +19,8 @@ s="vuter raja dilo bor"
 # print(s.isspace()) # only spaces
 # print(s.count("o")) #count occurance
 # print(s.replace("raja", "rani")) ##WOWOWOWOWOW
-# print(s.find("dilo")) ##returns the index of d , ow -1
-# print(s.index("bor"))
+print(s.find("cilo")) ##returns the index of d , ow -1
+print(s.index("cilo")) ##gives value error
 z="     vuter raja dilo bor      "
 # print(z.strip()) ##removes spaces
 # print(z.lstrip())
