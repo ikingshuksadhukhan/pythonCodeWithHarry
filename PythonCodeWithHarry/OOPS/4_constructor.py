@@ -1,6 +1,9 @@
 class employee:
     language="yaml"
     salary=10
+
+##  def __init__(self): ##default constructor 
+ ##     print("constructor of employee")
         
     def __init__(self,name,language,salary): ##dunder method, automatically called
         self.name=name

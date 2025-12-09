@@ -1,0 +1,22 @@
+##super keyword is used to access the methods of a super class in the derived class
+
+class employee:
+    def __init__(self): ##default constructor
+        print("constructor of employee")
+    a=1
+class programmer(employee):
+    def __init__(self):
+        print("constructor of programmer")   
+    b=2
+class manager(programmer):
+    def __init__(self):
+        super().__init__()
+        print("constructor of manager")
+    c=3
+
+# o=employee()
+# print(o.a)
+# o=programmer()
+# print(o.a,o.b)
+o=manager()
+print(o.a,o.b,o.c)
